@@ -1,0 +1,13 @@
+workspace(name = "node_example")
+
+local_repository(
+    name = "rules_kotlin",
+    path = "../..",
+)
+
+load("@rules_kotlin//kotlin:core.bzl", "kt_register_toolchains")
+load("@rules_kotlin//kotlin:repositories.bzl", "kotlin_repositories")
+
+kotlin_repositories()
+
+kt_register_toolchains()

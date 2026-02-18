@@ -1,0 +1,17 @@
+load("@rules_kotlin//kotlin:js.bzl", "kt_js_library")
+
+kt_js_library(
+    name = "hello_klib",
+    srcs = [
+        "App.kt",
+    ],
+)
+
+kt_js_library(
+    name = "hello_js",
+    srcs = [
+        "Main.kt",
+    ],
+    output_kind = "js",
+    deps = [":hello_klib"],
+)

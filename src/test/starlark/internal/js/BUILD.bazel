@@ -1,0 +1,3 @@
+load(":js_compilation_mode_test.bzl", "js_compilation_mode_test_suite")
+
+js_compilation_mode_test_suite(name = "js_tests")
