@@ -55,3 +55,11 @@ KtJvmInfo = provider(
         "transitive_source_jars": "Returns the Jars containing source files of the current target and all of its transitive dependencies. [intellij-aspect]",
     },
 )
+
+KtJsInfo = provider(
+    fields = {
+        "js_file": "The transpiled JS output, if producing JS at a leaf target",
+        "klibs": "The klibs emitted by this target",
+        "transitive_klibs": "A depset of klibs transitively produced through this target",
+    },
+)

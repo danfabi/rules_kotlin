@@ -2,6 +2,10 @@
 
 These are series of code samples useful for configuring a variety of use cases. They also serve as integration tests.
 
+## Notable examples
+1. `examples/trivial`: minimal JVM setup
+2. `examples/node`: minimal Kotlin/JS setup (`kt_js_library` to `klib` and `js`)
+
 ## Adding a new integration test
 1. Create a new workspace in the `examples` directory
 1. Ensure that the `rules_kotlin` repository is named `rules_kotlin`

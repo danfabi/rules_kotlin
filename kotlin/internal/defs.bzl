@@ -15,6 +15,7 @@ load(
     "//src/main/starlark/core/compile:common.bzl",
     _JAVA_RUNTIME_TOOLCHAIN_TYPE = "JAVA_RUNTIME_TOOLCHAIN_TYPE",
     _JAVA_TOOLCHAIN_TYPE = "JAVA_TOOLCHAIN_TYPE",
+    _KtJsInfo = "KtJsInfo",
     _KtJvmInfo = "KtJvmInfo",
 )
 load(
@@ -39,6 +40,7 @@ KT_COMPILER_REPO = "com_github_jetbrains_kotlin"
 KSP_COMPILER_PLUGIN_REPO = "com_github_google_ksp"
 
 KtJvmInfo = _KtJvmInfo
+KtJsInfo = _KtJsInfo
 
 KtCompilerPluginInfo = _KtCompilerPluginInfo
 

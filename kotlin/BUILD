@@ -14,6 +14,7 @@
 load("//src/main/starlark/release:packager.bzl", "release_archive")
 
 exports_files([
+    "js.bzl",
     "jvm.bzl",
     "lint.bzl",
     "core.bzl",

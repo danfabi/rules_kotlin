@@ -280,4 +280,11 @@ class KotlinToolchain private constructor(
       return KotlincInvoker(toolchain = toolchain, clazz = clazz)
     }
   }
+
+  class K2JSCompilerInvoker(
+    toolchain: KotlinToolchain,
+  ) : KotlincInvoker(
+      toolchain,
+      "io.bazel.kotlin.compiler.BazelK2JSCompiler",
+    )
 }

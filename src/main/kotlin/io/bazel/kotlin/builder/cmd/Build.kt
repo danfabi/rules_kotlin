@@ -19,6 +19,7 @@ package io.bazel.kotlin.builder.cmd
 
 import io.bazel.kotlin.builder.tasks.CompileKotlin
 import io.bazel.kotlin.builder.tasks.KotlinBuilder
+import io.bazel.kotlin.builder.tasks.js.Kotlin2JsTaskExecutor
 import io.bazel.kotlin.builder.tasks.jvm.InternalCompilerPlugins
 import io.bazel.kotlin.builder.tasks.jvm.KotlinJvmTaskExecutor
 import io.bazel.kotlin.builder.toolchain.KotlinToolchain
@@ -40,7 +41,8 @@ object Build {
           )
         val compilerBuilder = KotlinToolchain.KotlincInvokerBuilder(toolchain)
         val jvmTaskExecutor = KotlinJvmTaskExecutor(compilerBuilder, plugins)
-        val builder = KotlinBuilder(jvmTaskExecutor)
+        val jsTaskExecutor = Kotlin2JsTaskExecutor(KotlinToolchain.K2JSCompilerInvoker(toolchain))
+        val builder = KotlinBuilder(jvmTaskExecutor, jsTaskExecutor)
         start(CompileKotlin(builder))
       }.run(::exitProcess)
   }

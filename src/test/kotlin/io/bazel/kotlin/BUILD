@@ -67,6 +67,12 @@ kt_rules_e2e_test(
 )
 
 kt_rules_e2e_test(
+    name = "KotlinJsAssertionTest",
+    srcs = ["KotlinJsAssertionTest.kt"],
+    data = ["//src/test/data/js:js_klib_tests"],
+)
+
+kt_rules_e2e_test(
     name = "KotlinJvmKspAssertionTest",
     srcs = ["KotlinJvmKspAssertionTest.kt"],
     data = ["//src/test/data/jvm/ksp"],
@@ -75,6 +81,7 @@ kt_rules_e2e_test(
 test_suite(
     name = "assertion_tests",
     tests = [
+        "KotlinJsAssertionTest",
         "KotlinJvm13Test",
         "KotlinJvmAssociatesBasicVisibilityTest",
         "KotlinJvmBasicAssertionTest",
