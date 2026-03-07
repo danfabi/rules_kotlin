@@ -78,6 +78,7 @@ KOTLINC_ARTIFACTS = struct(
         plugin = {},
         runtime = {
             "kotlin-stdlib-js-klib": "lib/kotlin-stdlib-js.klib",
+            "kotlin-test-js-klib": "lib/kotlin-test-js.klib",
         },
         compile = {},
     ),

@@ -1,3 +1,6 @@
 load(":js_compilation_mode_test.bzl", "js_compilation_mode_test_suite")
+load(":js_test_rule_test.bzl", "js_test_rule_test_suite")
 
 js_compilation_mode_test_suite(name = "js_tests")
+
+js_test_rule_test_suite(name = "js_rule_tests")

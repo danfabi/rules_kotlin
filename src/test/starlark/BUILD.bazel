@@ -1,4 +1,5 @@
 load("//src/test/starlark/internal/js:js_compilation_mode_test.bzl", "js_compilation_mode_test_suite")
+load("//src/test/starlark/internal/js:js_test_rule_test.bzl", "js_test_rule_test_suite")
 load("//src/test/starlark/internal/jvm:resource_strip_prefix_test.bzl", "strip_resource_prefix_test_suite")
 load("//src/test/starlark/internal/lint:ktlint_fix_runfiles_test.bzl", "ktlint_fix_runfiles_test_suite")
 load(":convert_test.bzl", "convert_test_suite")
@@ -9,6 +10,8 @@ strip_resource_prefix_test_suite(name = "resource_strip_prefix_tests")
 
 js_compilation_mode_test_suite(name = "js_compilation_mode_tests")
 
+js_test_rule_test_suite(name = "js_rule_tests")
+
 ktlint_fix_runfiles_test_suite(name = "ktlint_fix_runfiles_tests")
 
 test_suite(
@@ -16,6 +19,7 @@ test_suite(
     tests = [
         ":convert_tests",
         ":js_compilation_mode_tests",
+        ":js_rule_tests",
         ":ktlint_fix_runfiles_tests",
         ":resource_strip_prefix_tests",
         "//src/test/starlark/ksp:ksp_tests",
